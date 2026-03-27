@@ -1,6 +1,6 @@
 'use client'
 
-import { Truck, Home, Package, Sofa, Clock } from 'lucide-react'
+import { Truck, Home, Package, Globe } from 'lucide-react'
 import { motion } from 'framer-motion'
 import ScrollReveal from './scroll-reveal'
 
@@ -11,6 +11,12 @@ export default function Services() {
       title: 'Local Moving',
       description: 'Fast moves in your local area with care.',
       color: 'bg-accent-blue/15 text-accent-blue',
+    },
+    {
+      icon: <Globe className="w-6 h-6 md:w-8 md:h-8" />,
+      title: 'Long-Distance Moves',
+      description: 'Safe interstate moving across FL, GA, AL, SC, TN and beyond. We manage complex logistics for a seamless state-to-state move.',
+      color: 'bg-indigo-500/15 text-indigo-600',
     },
     {
       icon: <Home className="w-6 h-6 md:w-8 md:h-8" />,
@@ -24,24 +30,12 @@ export default function Services() {
       description: 'Careful packing and unpacking services.',
       color: 'bg-green-500/15 text-green-600',
     },
-    {
-      icon: <Sofa className="w-6 h-6 md:w-8 md:h-8" />,
-      title: 'Furniture Moving',
-      description: 'We move all types of furniture safely.',
-      color: 'bg-purple-500/15 text-purple-600',
-    },
-    {
-      icon: <Clock className="w-6 h-6 md:w-8 md:h-8" />,
-      title: 'Last-Minute Moves',
-      description: 'Same-day moving when you need it.',
-      color: 'bg-orange-500/15 text-orange-600',
-    },
   ]
 
   return (
     <section id="services" className="py-16 md:py-24 bg-background relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 md:gap-6">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 max-w-7xl mx-auto">
           {services.map((service, index) => (
             <ScrollReveal key={service.title} direction="up" delay={index * 0.05}>
               <motion.div
